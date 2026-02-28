@@ -16,9 +16,9 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Saint Beauty Clinic | Aesthetic & Beauty Clinic, Mapperley Nottingham",
+  title: "The Skinologist Nottingham | Glass Skin Facials & Advanced Aesthetics",
   description:
-    "Saint Beauty Clinic Nottingham – medical-grade aesthetics, fat freezing, injectables, skin boosters, BBL. GPhC-registered. Mapperley Top. Book via Instagram or Fresha.",
+    "The Skinologist Nottingham – medical-grade facials, Glass Skin treatments, anti-wrinkle, fillers, skin boosters, microneedling. Colwick, Nottingham. DM to book.",
 };
 
 export default function RootLayout({

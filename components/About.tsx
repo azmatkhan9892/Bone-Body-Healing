@@ -3,7 +3,6 @@ import Image from "next/image";
 export default function About() {
   return (
     <section id="about" className="section-padding bg-gradient-animated relative overflow-hidden">
-      {/* Subtle radial gradient overlay */}
       <div className="absolute inset-0 bg-gradient-radial pointer-events-none opacity-60" />
       <div className="max-w-5xl mx-auto px-4 sm:px-6 relative">
         <p
@@ -16,7 +15,7 @@ export default function About() {
           className="heading-aesthetic text-3xl sm:text-4xl mb-12 animate-fade-in-up opacity-0"
           style={{ animationDelay: "0.2s", animationFillMode: "forwards" }}
         >
-          Saint Beauty Clinic
+          The Skinologist Nottingham
         </h2>
 
         <div className="grid md:grid-cols-2 gap-14 items-center">
@@ -26,7 +25,7 @@ export default function About() {
           >
             <Image
               src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=800&q=80"
-              alt="Saint Beauty Clinic - Mapperley Nottingham"
+              alt="The Skinologist Nottingham - Colwick"
               fill
               className="object-cover transition-transform duration-700 hover:scale-105"
               sizes="(max-width: 768px) 100vw, 50vw"
@@ -39,26 +38,26 @@ export default function About() {
               className="text-lg text-charcoal/85 leading-relaxed animate-fade-in-up opacity-0"
               style={{ animationDelay: "0.35s", animationFillMode: "forwards" }}
             >
-              <strong className="text-navy">Saint Beauty Clinic</strong> is an aesthetic and beauty clinic in the <strong className="text-navy">Mapperley / Woodthorpe</strong> area of Nottingham, UK—near Mapperley Top and the Plains Road vicinity. We combine traditional beauty services with non-surgical medical-grade treatments.
+              <strong className="text-navy">The Skinologist Nottingham</strong> is a specialized aesthetics and skincare clinic in <strong className="text-navy">Colwick, Nottingham</strong>—in the Colwick Business Park area east of the city centre. We focus on medical-grade facials, skin rejuvenation, and injectable treatments for ultra-smooth, glowing &quot;glass skin&quot; results.
             </p>
             <p
               className="text-charcoal/85 leading-relaxed animate-fade-in-up opacity-0"
               style={{ animationDelay: "0.45s", animationFillMode: "forwards" }}
             >
-              Our clinic is one of the first in Nottingham to offer <strong className="text-navy">fat freezing (cryolipolysis)</strong>, alongside anti-wrinkle injections, dermal fillers, skin boosters, BBL treatments, and under-eye rejuvenation. All aesthetic procedures are performed by a <strong className="text-navy">GPhC-registered medic</strong>, so you get professional, results-driven care in a welcoming setting.
+              Owner and practitioner <strong className="text-navy">Bec</strong> is a passionate aesthetician, skin specialist, and Glass Skin Facial expert with extensive experience in makeup and skin. We use tailored treatments and brands like <strong className="text-navy">Circadia</strong>, offering natural enhancements and personalised skincare for consistent, glowy results.
             </p>
             <p
               className="text-charcoal/85 leading-relaxed animate-fade-in-up opacity-0"
               style={{ animationDelay: "0.55s", animationFillMode: "forwards" }}
             >
-              We also offer pampering beauty services—think nails and lashes—under our &quot;Honey Pot Nails and Beauty&quot; branding. Saint Beauty Clinic is your perfect escape to get pampered while enjoying advanced aesthetics when you want them.
+              The clinic is registered as <strong className="text-navy">THE SKINOLOGIST LTD</strong>. Book via Instagram DM or platforms like FacesConsent. Premium, results-focused care in a calm, professional setting.
             </p>
             <a
               href="#contact"
               className="inline-block btn-aesthetic bg-gradient-to-r from-rosegold via-blush to-rosegold text-white hover:shadow-glow hover:scale-105 transition-all duration-300 mt-2 animate-fade-in-up opacity-0 shine-hover"
               style={{ animationDelay: "0.65s", animationFillMode: "forwards" }}
             >
-              Get in touch
+              DM to book
             </a>
           </div>
         </div>

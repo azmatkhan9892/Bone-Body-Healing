@@ -2,50 +2,49 @@ import Image from "next/image";
 
 const services = [
   {
-    title: "Aesthetic injectables",
+    title: "Glass Skin Facials",
     description:
-      "Anti-wrinkle injections (e.g., Botox-like) and dermal fillers for a refreshed, natural look. Performed by our GPhC-registered medic.",
+      "Nottingham's Glass Skin Facial specialist. Tailored treatments for ultra-smooth, glowing, hydrated complexion and that coveted glass skin look.",
+    image:
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&q=80",
+    alt: "Glass skin facial treatment",
+  },
+  {
+    title: "Medical-grade facials",
+    description:
+      "Tailored facials using brands like Circadia / Circadia Skin UK. Professional, results-driven care for your skin.",
     image:
       "https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=600&q=80",
-    alt: "Anti-wrinkle and dermal filler treatment",
+    alt: "Medical grade facial",
   },
   {
-    title: "Fat freezing (Cryolipolysis)",
+    title: "Anti-wrinkle & dermal fillers",
     description:
-      "Noted as one of the first in Nottingham to offer fat freezing. Non-surgical body contouring for stubborn areas.",
-    image:
-      "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&q=80",
-    alt: "Fat freezing and body contouring treatment",
+      "Anti-wrinkle injections (e.g. Botox-like) and dermal fillers for natural-looking refreshment and enhancement.",
+    image: "/asset/anti-wrinkle-fillers.png",
+    alt: "Anti-wrinkle and filler treatments",
   },
   {
-    title: "BBL (Brazilian Butt Lift)",
+    title: "Skin boosters",
     description:
-      "Non-surgical BBL and skin/body treatments to shape and enhance. Medical-grade technology with professional oversight.",
-    image:
-      "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=600&q=80",
-    alt: "BBL and body contouring",
-  },
-  {
-    title: "Skin boosters & rejuvenation",
-    description:
-      "Jalupro under-eye rejuvenation, 8-point face lift treatments, and skin boosters for a glowing, lifted result.",
+      "Skin boosters for hydration and rejuvenation. Support a dewy, healthy glow and improved skin quality.",
     image: "/asset/skin-boosters-rejuvenation.png",
-    alt: "Skin boosters and facial rejuvenation",
+    alt: "Skin boosters and rejuvenation",
   },
   {
-    title: "Nails, lashes & pampering",
+    title: "Microneedling",
     description:
-      "Other beauty treatments: nails, lashes, and pampering services—linked to our Honey Pot Nails and Beauty branding on Facebook.",
-    image: "/asset/lashes.png",
-    alt: "Nails and beauty pampering",
+      "Microneedling for collagen stimulation, fine lines, acne, pores and scarring. Advanced skin renewal.",
+    image: "/asset/microneedling.jpg",
+    alt: "Microneedling treatment",
   },
   {
-    title: "General aesthetics",
+    title: "Advanced skin treatments",
     description:
-      "GPhC-registered medic performing treatments—indicating regulated medical oversight for safe, professional results.",
+      "Collagen boosting, acne and congestion management, pore minimization. Natural enhancements and personalised skincare.",
     image:
       "https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600&q=80",
-    alt: "Aesthetic clinic and professional treatment",
+    alt: "Advanced aesthetics clinic",
   },
 ];
 
@@ -61,7 +60,7 @@ export default function Services() {
           Our Services
         </h2>
         <p className="text-charcoal/75 max-w-2xl mb-14 leading-relaxed animate-fade-in-up opacity-0" style={{ animationDelay: "0.2s", animationFillMode: "forwards" }}>
-          Medical-grade aesthetics and beauty in Mapperley. From injectables and fat freezing to nails and lashes—book via Instagram DM, phone, or Fresha.
+          Medical-grade facials, Glass Skin treatments and advanced aesthetics in Colwick, Nottingham. DM to book or use FacesConsent.
         </p>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -71,7 +70,7 @@ export default function Services() {
               className="group bg-white rounded-aesthetic overflow-hidden shadow-soft border-2 border-blush-soft/80 hover:shadow-glow hover:border-transparent hover:shadow-[0_0_0_2px_transparent,0_8px_32px_-8px_rgba(183,110,121,0.25)] relative animate-fade-in-up opacity-0 transition-all duration-500 hover:-translate-y-2"
               style={{ animationDelay: staggerDelays[i], animationFillMode: "forwards" }}
             >
-              <div className="absolute inset-0 rounded-aesthetic bg-gradient-to-br from-blush/20 via-transparent to-lavender/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
+              <div className="absolute inset-0 rounded-aesthetic bg-gradient-to-br from-blush/20 via-transparent to-aqua/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
               <div className="relative aspect-[4/3] overflow-hidden">
                 <Image
                   src={service.image}
@@ -93,37 +92,36 @@ export default function Services() {
         <div className="mt-16 pt-10 border-t border-blush-soft/80">
           <h3 className="heading-aesthetic text-lg mb-4">All our services</h3>
           <ul className="text-charcoal/75 text-sm space-y-2.5 columns-1 sm:columns-2 leading-relaxed">
-            <li className="flex items-start gap-2"><span className="text-rosegold mt-0.5">·</span> Aesthetic injectables: anti-wrinkle injections (e.g., Botox-like), dermal fillers</li>
-            <li className="flex items-start gap-2"><span className="text-rosegold mt-0.5">·</span> Fat freezing (Cryolipolysis) — one of the first in Nottingham</li>
-            <li className="flex items-start gap-2"><span className="text-rosegold mt-0.5">·</span> BBL (Brazilian Butt Lift non-surgical or skin treatments)</li>
-            <li className="flex items-start gap-2"><span className="text-rosegold mt-0.5">·</span> Skin boosters/rejuvenation (e.g., Jalupro under-eye, 8-point face lift)</li>
-            <li className="flex items-start gap-2"><span className="text-rosegold mt-0.5">·</span> Nails, lashes & pampering (Honey Pot Nails and Beauty)</li>
-            <li className="flex items-start gap-2"><span className="text-rosegold mt-0.5">·</span> General aesthetics: GPhC-registered medic, regulated medical oversight</li>
+            <li className="flex items-start gap-2"><span className="text-rosegold mt-0.5">·</span> Glass Skin Facials</li>
+            <li className="flex items-start gap-2"><span className="text-rosegold mt-0.5">·</span> Medical-grade facials (e.g. Circadia)</li>
+            <li className="flex items-start gap-2"><span className="text-rosegold mt-0.5">·</span> Anti-wrinkle injections & dermal fillers</li>
+            <li className="flex items-start gap-2"><span className="text-rosegold mt-0.5">·</span> Skin boosters (hydration, rejuvenation)</li>
+            <li className="flex items-start gap-2"><span className="text-rosegold mt-0.5">·</span> Microneedling (collagen, fine lines, acne, pores, scarring)</li>
+            <li className="flex items-start gap-2"><span className="text-rosegold mt-0.5">·</span> Advanced skin: collagen boosting, acne/congestion, pore minimization, natural enhancements</li>
           </ul>
         </div>
 
         <p className="mt-12 text-sm text-charcoal/65 leading-relaxed">
-          GPhC-registered medic. Follow us on Instagram{" "}
+          Follow us on Instagram{" "}
           <a
-            href="https://www.instagram.com/saint_beauty_clinic/"
+            href="https://www.instagram.com/the_skinologist_nottingham/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-rosegold font-medium underline hover:text-rosegold/80 transition-colors"
           >
-            @saint_beauty_clinic
+            @the_skinologist_nottingham
           </a>
           {" "}
-          for before/afters and updates. Also on Facebook as{" "}
+          and TikTok{" "}
           <a
-            href="https://www.facebook.com/SaintBeautyClinic"
+            href="https://www.tiktok.com/@theskinologistnottingham"
             target="_blank"
             rel="noopener noreferrer"
             className="text-rosegold font-medium underline hover:text-rosegold/80 transition-colors"
           >
-            Saint Beauty Clinic
+            @theskinologistnottingham
           </a>
-          {" "}
-          (Honey Pot Nails and Beauty).
+          . DM to book.
         </p>
       </div>
     </section>
