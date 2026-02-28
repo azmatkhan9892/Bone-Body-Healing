@@ -1,0 +1,4 @@
+# Netlify – Saint Beauty Clinic (Next.js)
+# Netlify auto-detects Next.js; this sets the build command.
+[build]
+  command = "npm run build"
