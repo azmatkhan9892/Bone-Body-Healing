@@ -16,9 +16,9 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "The Skinologist Nottingham | Glass Skin Facials & Advanced Aesthetics",
+  title: "Edge Aesthetics | Nottingham – Natural Enhancements & Advanced Aesthetics",
   description:
-    "The Skinologist Nottingham – medical-grade facials, Glass Skin treatments, anti-wrinkle, fillers, skin boosters, microneedling. Colwick, Nottingham. DM to book.",
+    "Edge Aesthetics Nottingham – dermal fillers, anti-wrinkle, microneedling, facials & skincare on Nuthall Road. Natural-looking results. Book via Fresha or DM.",
 };
 
 export default function RootLayout({
