@@ -16,9 +16,9 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Edge Aesthetics | Nottingham – Natural Enhancements & Advanced Aesthetics",
+  title: "City Restaurant | Authentic Kurdish & Middle Eastern Food – Radford, Nottingham",
   description:
-    "Edge Aesthetics Nottingham – dermal fillers, anti-wrinkle, microneedling, facials & skincare on Nuthall Road. Natural-looking results. Book via Fresha or DM.",
+    "City Restaurant Nottingham – authentic Kurdish & Middle Eastern cuisine on Radford Road. Shawarma, grills, rice dishes, soups. Dine-in & takeaway. Order on Uber Eats & Just Eat. 44-46 Radford Road NG7 5FT.",
 };
 
 export default function RootLayout({
@@ -28,7 +28,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${cormorant.variable} ${outfit.variable}`}>
-      <body className="font-sans antialiased bg-offwhite text-charcoal/90">
+      <body className="font-sans antialiased bg-cream text-charcoal/90">
         <Header />
         {children}
       </body>

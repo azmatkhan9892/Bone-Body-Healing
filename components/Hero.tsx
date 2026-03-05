@@ -3,44 +3,48 @@ import Link from "next/link";
 
 export default function Hero() {
   return (
-    <section className="relative min-h-[90vh] flex items-center overflow-hidden">
+    <section className="relative min-h-[92vh] flex items-center overflow-hidden">
       <div className="absolute inset-0">
         <Image
-          src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=1920&q=80"
-          alt="Edge Aesthetics Nottingham - natural enhancements and advanced aesthetics"
+          src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=1920&q=85"
+          alt="City Restaurant Nottingham - authentic Kurdish and Middle Eastern shawarma and grilled food"
           fill
           className="object-cover object-center scale-105"
           priority
           sizes="100vw"
         />
         <div
-          className="absolute inset-0 opacity-90 bg-[length:300%_300%] animate-gradient-shift"
+          className="absolute inset-0 bg-[length:300%_300%] animate-gradient-shift"
           style={{
             backgroundImage:
-              "linear-gradient(135deg, rgba(51,51,51,0.75) 0%, rgba(245,225,218,0.3) 35%, rgba(232,195,158,0.2) 65%, rgba(255,228,225,0.15) 100%)",
+              "linear-gradient(135deg, rgba(44,44,44,0.75) 0%, rgba(139,69,19,0.4) 35%, rgba(255,69,0,0.2) 65%, rgba(44,44,44,0.85) 100%)",
           }}
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-navy/60" />
+        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-charcoal/80" />
       </div>
 
-      <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 py-28">
+      <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-28 text-center md:text-left">
         <p
-          className="text-xs uppercase tracking-[0.25em] text-nude-light/95 mb-4 font-medium animate-fade-in-up opacity-0 stagger-1"
+          className="text-xs uppercase tracking-[0.3em] text-gold font-semibold mb-4 animate-fade-in-up opacity-0 stagger-1"
           style={{ animationFillMode: "forwards" }}
         >
-          Nuthall Road, Nottingham
+          Radford Road, Nottingham
         </p>
         <h1
-          className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold leading-[1.1] tracking-tight mb-5 text-white animate-fade-in-up opacity-0 stagger-2"
+          className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-[1.05] tracking-tight mb-5 text-white drop-shadow-lg animate-fade-in-up opacity-0 stagger-2"
           style={{ animationFillMode: "forwards" }}
         >
-          Edge Aesthetics
+          Authentic Kurdish
+          <br />
+          <span className="text-gold">& Middle Eastern</span>
+          <br />
+          Cuisine
         </h1>
         <p
-          className="text-lg sm:text-xl text-white/90 max-w-xl mb-10 leading-relaxed animate-fade-in-up opacity-0 stagger-3"
+          className="text-lg sm:text-xl text-white/95 max-w-xl mb-10 leading-relaxed animate-fade-in-up opacity-0 stagger-3"
           style={{ animationFillMode: "forwards" }}
         >
-          Pretty, natural enhancements. Dermal fillers, anti-wrinkle, microneedling, facials & more. Enhance, empower & embrace your natural beauty. Book via Fresha or DM.
+          Sizzling shawarma, tender grills, hearty rice dishes & fresh flavours. Dine in or takeaway—generous portions, authentic taste. A hidden gem in the heart of Nottingham.
         </p>
         <div
           className="flex flex-wrap gap-4 animate-fade-in-up opacity-0 stagger-4"
@@ -48,15 +52,15 @@ export default function Hero() {
         >
           <Link
             href="#contact"
-            className="btn-aesthetic bg-gradient-to-r from-nude via-nude-light to-champagne text-charcoal font-medium hover:shadow-glow hover:scale-105 transition-all duration-500 shine-hover"
+            className="btn-aesthetic bg-gradient-to-r from-flame via-spice to-brown text-white font-semibold hover:shadow-cardHover hover:scale-105 transition-all duration-500 shine-hover border-0"
           >
-            Book now
+            Order now
           </Link>
           <Link
-            href="#services"
-            className="btn-aesthetic bg-white/15 text-white backdrop-blur-sm border-2 border-white/40 hover:bg-white/25 hover:border-nude-light hover:scale-105 transition-all duration-300"
+            href="#menu"
+            className="btn-aesthetic bg-white/20 text-white backdrop-blur-sm border-2 border-gold/60 hover:bg-white/30 hover:border-gold hover:scale-105 transition-all duration-300"
           >
-            Our services
+            View menu
           </Link>
         </div>
       </div>

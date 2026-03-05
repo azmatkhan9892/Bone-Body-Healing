@@ -10,7 +10,7 @@
     @apply text-charcoal/90;
   }
   ::selection {
-    @apply bg-nude-soft text-charcoal;
+    @apply bg-gold-warm/40 text-brown-dark;
   }
 }
 
@@ -22,17 +22,17 @@
     @apply py-24 sm:py-32;
   }
   .heading-aesthetic {
-    @apply font-serif font-semibold tracking-tight text-charcoal;
+    @apply font-serif font-semibold tracking-tight text-brown-dark;
   }
   /* Animated gradient background */
   .bg-gradient-animated {
-    background: linear-gradient(135deg, #FFE4E1 0%, #FFF0EB 25%, #F5E1DA 50%, #FFF0EB 75%, #FFE4E1 100%);
+    background: linear-gradient(135deg, #F5F5DC 0%, #FFF8F0 25%, #F5F5DC 50%, #FFF8F0 75%, #F5F5DC 100%);
     background-size: 300% 300%;
     animation: gradientMove 10s ease infinite;
   }
   /* Gradient text */
   .text-gradient-aesthetic {
-    @apply bg-clip-text text-transparent bg-gradient-to-r from-champagne via-charcoal to-champagne bg-[length:200%_auto];
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-brown-dark via-gold to-brown-dark bg-[length:200%_auto];
     animation: gradientShiftText 6s ease infinite;
   }
   /* Shine effect on hover */
