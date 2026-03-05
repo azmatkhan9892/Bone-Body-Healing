@@ -16,9 +16,9 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Amen Habesha Restaurant | Authentic Ethiopian & Habesha Cuisine – Nottingham",
+  title: "Ceylon Pearl | Authentic Sri Lankan (Ceylon) Cuisine – Nottingham",
   description:
-    "Amen Habesha Cuisine Nottingham – authentic Ethiopian & Eritrean food on Long Row. Injera platters, wats, kitfo, vegan options. Communal dining, big portions. 48 Long Row NG1 6JB. Reservations +44 7463 060322.",
+    "Ceylon Pearl Nottingham – authentic Sri Lankan food in Hyson Green/Radford. Rice & curry, hoppers, kottu roti, devilled dishes, string hoppers. Bold spices, coconut, hearty portions. CEYLON PEARL LTD. NG7.",
 };
 
 export default function RootLayout({
