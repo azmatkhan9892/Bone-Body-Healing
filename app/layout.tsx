@@ -16,9 +16,9 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "City Restaurant | Authentic Kurdish & Middle Eastern Food – Radford, Nottingham",
+  title: "Giza | Egyptian Street Food | Nottingham – Kushari, Falafel & Cairo Flavours",
   description:
-    "City Restaurant Nottingham – authentic Kurdish & Middle Eastern cuisine on Radford Road. Shawarma, grills, rice dishes, soups. Dine-in & takeaway. Order on Uber Eats & Just Eat. 44-46 Radford Road NG7 5FT.",
+    "Giza Nottingham – authentic Egyptian street food on Hartley Road. Signature Kushari, falafel, chicken bowls, burgers, munch boxes. Dine-in in our pharaonic space or order on Uber Eats & Deliveroo. 132 Hartley Road NG7 3AQ. Wed–Sun 4–10pm.",
 };
 
 export default function RootLayout({
