@@ -16,9 +16,9 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Giza | Egyptian Street Food | Nottingham – Kushari, Falafel & Cairo Flavours",
+  title: "Amen Habesha Restaurant | Authentic Ethiopian & Habesha Cuisine – Nottingham",
   description:
-    "Giza Nottingham – authentic Egyptian street food on Hartley Road. Signature Kushari, falafel, chicken bowls, burgers, munch boxes. Dine-in in our pharaonic space or order on Uber Eats & Deliveroo. 132 Hartley Road NG7 3AQ. Wed–Sun 4–10pm.",
+    "Amen Habesha Cuisine Nottingham – authentic Ethiopian & Eritrean food on Long Row. Injera platters, wats, kitfo, vegan options. Communal dining, big portions. 48 Long Row NG1 6JB. Reservations +44 7463 060322.",
 };
 
 export default function RootLayout({
