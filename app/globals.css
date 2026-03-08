@@ -10,7 +10,7 @@
     @apply text-charcoal/90;
   }
   ::selection {
-    @apply bg-totonPink/30 text-charcoal;
+    @apply bg-boneTeal/25 text-charcoal;
   }
 }
 
@@ -22,17 +22,17 @@
     @apply py-24 sm:py-32;
   }
   .heading-aesthetic {
-    @apply font-serif font-semibold tracking-tight text-totonPink-dark;
+    @apply font-serif font-semibold tracking-tight text-boneTeal;
   }
   /* Animated gradient background */
   .bg-gradient-animated {
-    background: linear-gradient(135deg, #FFFFFF 0%, #F8C8DC 20%, #F5F5DC 50%, #F8C8DC 80%, #FFFFFF 100%);
+    background: linear-gradient(135deg, #FFFFFF 0%, #F5F5F5 25%, rgba(0,128,128,0.04) 50%, #F5F5F5 75%, #FFFFFF 100%);
     background-size: 300% 300%;
     animation: gradientMove 10s ease infinite;
   }
   /* Gradient text */
   .text-gradient-aesthetic {
-    @apply bg-clip-text text-transparent bg-gradient-to-r from-totonPink-dark via-totonGold to-totonMint bg-[length:200%_auto];
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-boneTeal via-boneGold to-boneGreen bg-[length:200%_auto];
     animation: gradientShiftText 6s ease infinite;
   }
   /* Shine effect on hover */

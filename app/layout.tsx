@@ -16,9 +16,9 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Toton Beauty Clinic | Beauty & Aesthetics – Toton, Beeston Nottingham",
+  title: "Bone & Body Healing | Injury Recovery, Massage & Therapy – Long Eaton Nottingham",
   description:
-    "Toton Beauty Clinic – beauty and aesthetics on Stapleford Lane, Toton Beeston Nottingham NG9. Botox, fillers, Radiesse, facials, microneedling, pedicures. Free consultations. Book via Fresha or 07584 245963.",
+    "Bone & Body Healing – wellness and therapy clinic in Long Eaton Nottingham. Thai massage, sports massage, cupping, injury recovery. BSc Sport & Exercise. Book via Fresha or 07501 082923.",
 };
 
 export default function RootLayout({

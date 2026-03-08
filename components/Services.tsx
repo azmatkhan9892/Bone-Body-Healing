@@ -2,32 +2,32 @@ import Image from "next/image";
 
 const services = [
   {
-    title: "Aesthetic injectables",
+    title: "Professional Thai massage",
     description:
-      "Botox (anti-wrinkle, brow lifts, full-face), dermal fillers, and Radiesse for volume and skin benefits. Natural-looking results and free consultations.",
-    image: "https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=600&q=80",
-    alt: "Botox and dermal fillers",
+      "Traditional Thai massage for relaxation, flexibility and recovery. Tailored to your needs—ease tightness, improve mobility and restore balance.",
+    image: "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600&q=80",
+    alt: "Thai massage therapy",
   },
   {
-    title: "Skin treatments",
+    title: "Sports & deep tissue massage",
     description:
-      "Mesoten/eye rejuvenation for dark circles and puffiness, microneedling, chemical peels, dermaplaning, microdermabrasion, acne facials and men's facials.",
-    image: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&q=80",
-    alt: "Skin treatments and facials",
+      "Sports and deep tissue massage for athletes and anyone with muscle tension, knots or post-exercise recovery. Evidence-based, hands-on therapy.",
+    image: "https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=600&q=80",
+    alt: "Sports and deep tissue massage",
   },
   {
-    title: "Facials & beauty basics",
+    title: "Cupping therapy",
     description:
-      "Various facials, facial extractions, and pampering. Professional care for a refreshed, glowing complexion.",
-    image: "https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600&q=80",
-    alt: "Facials and beauty treatments",
+      "Cupping for muscle tension, recovery and relaxation. Not just for athletes—helps with constant tightness from sitting, stress and postural issues.",
+    image: "https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?w=600&q=80",
+    alt: "Cupping therapy",
   },
   {
-    title: "Pedicures & gel toes",
+    title: "Body alignment & recovery",
     description:
-      "Excella Beauty Foot—pedicures, gel toes and foot care. The perfect escape for pampering and well-groomed feet.",
-    image: "https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=600&q=80",
-    alt: "Pedicures and gel toes",
+      "Body alignments, joint corrections and personalized sessions to recover, restore and move better. Address weakness, imbalance and mobility.",
+    image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&q=80",
+    alt: "Body alignment and recovery",
   },
 ];
 
@@ -36,24 +36,24 @@ const staggerDelays = ["0.1s", "0.18s", "0.26s", "0.34s"];
 export default function Services() {
   return (
     <section id="services" className="section-padding bg-gradient-to-b from-white via-cream/50 to-white relative overflow-hidden">
-      <div className="absolute top-0 left-0 right-0 h-64 bg-gradient-to-b from-totonPink/20 to-transparent pointer-events-none" />
+      <div className="absolute top-0 left-0 right-0 h-64 bg-gradient-to-b from-boneTeal/20 to-transparent pointer-events-none" />
       <div className="max-w-6xl mx-auto px-4 sm:px-6 relative">
-        <p className="text-xs uppercase tracking-[0.2em] text-totonPink-dark font-semibold mb-3 animate-fade-in-up opacity-0" style={{ animationDelay: "0.1s", animationFillMode: "forwards" }}>What we offer</p>
-        <h2 className="heading-aesthetic text-3xl sm:text-4xl mb-4 bg-gradient-to-r from-totonPink-dark via-totonGold to-totonMint bg-clip-text text-transparent bg-[length:200%_auto] animate-gradient-shift">
+        <p className="text-xs uppercase tracking-[0.2em] text-boneTeal font-semibold mb-3 animate-fade-in-up opacity-0" style={{ animationDelay: "0.1s", animationFillMode: "forwards" }}>What we offer</p>
+        <h2 className="heading-aesthetic text-3xl sm:text-4xl mb-4 bg-gradient-to-r from-boneTeal via-boneGold to-boneGreen bg-clip-text text-transparent bg-[length:200%_auto] animate-gradient-shift">
           Our Services
         </h2>
         <p className="text-charcoal/80 max-w-2xl mb-14 leading-relaxed animate-fade-in-up opacity-0" style={{ animationDelay: "0.2s", animationFillMode: "forwards" }}>
-          Beauty and aesthetics in Toton, Beeston. Botox, fillers, Radiesse, facials, microneedling, skin treatments, pedicures and more. Free consultations. Book via Fresha, call 07584 245963 or DM.
+          Injury recovery and therapy in Long Eaton, Nottingham. Thai massage, sports massage, cupping, body alignments. BSc Sport & Exercise. Book via Fresha, call 07501 082923 or DM.
         </p>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {services.map((service, i) => (
             <article
               key={service.title}
-              className="group bg-white rounded-aesthetic overflow-hidden shadow-soft border-2 border-totonPink/20 hover:shadow-cardHover hover:border-totonPink/40 relative animate-fade-in-up opacity-0 transition-all duration-500 hover:-translate-y-2"
+              className="group bg-white rounded-aesthetic overflow-hidden shadow-soft border-2 border-boneTeal/20 hover:shadow-cardHover hover:border-boneTeal/40 relative animate-fade-in-up opacity-0 transition-all duration-500 hover:-translate-y-2"
               style={{ animationDelay: staggerDelays[i], animationFillMode: "forwards" }}
             >
-              <div className="absolute inset-0 rounded-aesthetic bg-gradient-to-br from-totonPink/20 via-transparent to-totonMint/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
+              <div className="absolute inset-0 rounded-aesthetic bg-gradient-to-br from-boneTeal/20 via-transparent to-boneGreen/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
               <div className="relative aspect-[4/3] overflow-hidden">
                 <Image
                   src={service.image}
@@ -62,7 +62,7 @@ export default function Services() {
                   className="object-cover group-hover:scale-110 transition-transform duration-700 ease-out"
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-totonPink-dark/70 via-totonGold/20 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-boneTeal/70 via-boneGold/20 to-transparent" />
                 <h3 className="absolute bottom-0 left-0 right-0 p-5 font-serif text-xl font-semibold text-white drop-shadow-md">
                   {service.title}
                 </h3>
@@ -72,19 +72,19 @@ export default function Services() {
           ))}
         </div>
 
-        <div className="mt-16 pt-10 border-t border-totonPink/20">
+        <div className="mt-16 pt-10 border-t border-boneTeal/20">
           <h3 className="heading-aesthetic text-lg mb-4">All our services</h3>
           <ul className="text-charcoal/75 text-sm space-y-2.5 columns-1 sm:columns-2 leading-relaxed">
-            <li className="flex items-start gap-2"><span className="text-totonPink-dark mt-0.5">·</span> Botox (anti-wrinkle, brow lifts, full-face), dermal fillers, Radiesse</li>
-            <li className="flex items-start gap-2"><span className="text-totonPink-dark mt-0.5">·</span> Mesoten/eye rejuvenation, microneedling, peels, dermaplaning, microdermabrasion</li>
-            <li className="flex items-start gap-2"><span className="text-totonPink-dark mt-0.5">·</span> Facials, extractions, acne facials, men's facials</li>
-            <li className="flex items-start gap-2"><span className="text-totonPink-dark mt-0.5">·</span> Pedicures, gel toes (Excella Beauty Foot)</li>
-            <li className="flex items-start gap-2"><span className="text-totonPink-dark mt-0.5">·</span> Spring offers, model calls; free consultations</li>
+            <li className="flex items-start gap-2"><span className="text-boneTeal mt-0.5">·</span> Professional Thai massage</li>
+            <li className="flex items-start gap-2"><span className="text-boneTeal mt-0.5">·</span> Sports/deep tissue massage</li>
+            <li className="flex items-start gap-2"><span className="text-boneTeal mt-0.5">·</span> Cupping therapy (muscle tension, recovery, relaxation)</li>
+            <li className="flex items-start gap-2"><span className="text-boneTeal mt-0.5">·</span> Body alignments, joint corrections, wellness massages</li>
+            <li className="flex items-start gap-2"><span className="text-boneTeal mt-0.5">·</span> Gift vouchers (e.g. spend £20 get £10 free); Mon–Fri by appointment</li>
           </ul>
         </div>
 
         <p className="mt-12 text-sm text-charcoal/65 leading-relaxed">
-          Book via <a href="https://www.fresha.com" target="_blank" rel="noopener noreferrer" className="text-totonPink-dark font-semibold hover:underline">Fresha</a>, call <a href="tel:+447584245963" className="text-totonPink-dark font-semibold hover:underline">07584 245963</a> or WhatsApp. Instagram <a href="https://www.instagram.com/totonbeautyclinic" target="_blank" rel="noopener noreferrer" className="text-totonPink-dark font-semibold hover:underline">@totonbeautyclinic</a> and Facebook for offers and DM bookings.
+          Book via <a href="https://www.fresha.com" target="_blank" rel="noopener noreferrer" className="text-boneTeal font-semibold hover:underline">Fresha</a>, call <a href="tel:+447501082923" className="text-boneTeal font-semibold hover:underline">07501 082923</a>, or DM on Facebook. Email boneandbodyhealing@gmail.com.
         </p>
       </div>
     </section>
