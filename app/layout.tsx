@@ -16,9 +16,9 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Ceylon Pearl | Authentic Sri Lankan (Ceylon) Cuisine – Nottingham",
+  title: "Toton Beauty Clinic | Beauty & Aesthetics – Toton, Beeston Nottingham",
   description:
-    "Ceylon Pearl Nottingham – authentic Sri Lankan food in Hyson Green/Radford. Rice & curry, hoppers, kottu roti, devilled dishes, string hoppers. Bold spices, coconut, hearty portions. CEYLON PEARL LTD. NG7.",
+    "Toton Beauty Clinic – beauty and aesthetics on Stapleford Lane, Toton Beeston Nottingham NG9. Botox, fillers, Radiesse, facials, microneedling, pedicures. Free consultations. Book via Fresha or 07584 245963.",
 };
 
 export default function RootLayout({
